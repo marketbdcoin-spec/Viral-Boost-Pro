@@ -1,0 +1,6 @@
+{
+  "name": "ViralBoost Pro",
+  "description": "ViralBoost Pro — Professional Social Growth Engine for TikTok & Facebook algorithmic promotion, VIP subscriptions, and real-time campaign tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

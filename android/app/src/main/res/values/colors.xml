@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vb_surface">#F8FAFC</color>
+    <color name="vb_slate">#0F172A</color>
+    <color name="vb_amber">#F59E0B</color>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ViralBoostPro" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/vb_slate</item>
+        <item name="android:navigationBarColor">@color/vb_surface</item>
+        <item name="android:windowBackground">@color/vb_surface</item>
+    </style>
+</resources>
